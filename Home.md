@@ -2,7 +2,7 @@
 
 Simply paste or type Arabic text into the textarea on the left.
 
-The 'Dictionary form' button (may appear at the bottom of the page on some browsers) removes diacritical marks for easier lookups.
+The 'Dictionary form' button removes diacritical marks for easier lookups.
 
 See YouTube video (click):
 <br>
