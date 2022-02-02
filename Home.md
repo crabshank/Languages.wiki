@@ -1,4 +1,4 @@
-### Arabic transliteration.html
+# Arabic transliteration.html
 
 Simply paste or type Arabic text into the textarea on the left.
 
