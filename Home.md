@@ -1,3 +1,9 @@
+# Japanese readings generator:
+
+Retreives all possible kanji readings from the Kanjidict2 database. Click on kanji with ruby text to show a select menu. All kanji use the first kun reading, by default.
+
+***
+
 # Search CJK characters by components:
 
 [CJK by IDS](https://github.com/crabshank/CJK_by_IDS)
